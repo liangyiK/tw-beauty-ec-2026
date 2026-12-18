@@ -1,0 +1,831 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Taiwan Beauty E-Commerce — Executive Growth Showcase | Anii</title>
+  <meta name="description" content="5-year Beauty Marketing × Ex-Software PM interactive research showcase built on the 2026 Taiwan Beauty E-Commerce Industry Report (v4.3)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sticky Minimal Navigation -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <span class="brand-mark">B</span>
+        <span class="brand-text" data-i18n="navBrand">TAIWAN BEAUTY EC · 2026</span>
+      </a>
+      <nav class="nav-links" aria-label="Section navigation">
+        <a href="#loreal" data-i18n="navLoreal">萊雅視角</a>
+        <a href="#market" data-i18n="navMarket">市場口徑</a>
+        <a href="#promo" data-i18n="navPromo">檔期模擬器</a>
+        <a href="#channel" data-i18n="navChannel">單位經濟</a>
+        <a href="#pricing" data-i18n="navPricing">價格與通路</a>
+        <a href="#geo" data-i18n="navGeo">OMO 與 AI</a>
+        <a href="#crm" data-i18n="navCrm">CRM 方法</a>
+        <a href="#roadmap" data-i18n="navRoadmap">2027 與 PM</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" id="btn-zh" class="active">繁中</button>
+          <button type="button" id="btn-en">EN</button>
+        </div>
+        <button type="button" class="btn-print" onclick="window.print()" data-i18n="btnPrint">列印 / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Floating Tooltip -->
+  <div id="tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <!-- Hero Section -->
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-kicker">
+              <span class="badge badge-gold" data-i18n="heroBadge1">EXECUTIVE BRIEFING · V4.3</span>
+              <span class="badge badge-neutral" data-i18n="heroBadge2">資料截止 2026-12-17</span>
+              <span class="badge badge-teal" data-i18n="heroBadge3">97 筆來源 · 51 張數據表</span>
+            </div>
+            <h1 data-i18n="heroTitle">把美妝直覺，<br />寫成可驗證的成長系統。</h1>
+            <p class="hero-subtitle" data-i18n="heroSub">
+              一份針對台灣美妝電商與全通路決策打造的互動式研究交付包。結合 <strong>5 年美妝行銷實戰</strong>與<strong>軟體 PM 的規格、邊界與驗收思維</strong>，把平台費率、檔期折扣、OMO 試用歸因與 AI 搜尋可見度，全部轉成能直接討論資源配置的決策工具。
+            </p>
+            <div class="hero-cta-row">
+              <a href="#promo" class="btn-primary" data-i18n="heroCta1">打開檔期決策模擬器 →</a>
+              <a href="#geo" class="btn-secondary" data-i18n="heroCta2">看 AI 搜尋萊雅品牌表現</a>
+            </div>
+          </div>
+
+          <aside class="profile-card">
+            <div class="profile-label" data-i18n="profileLabel">CANDIDATE POSITIONING</div>
+            <div class="profile-name">Anii</div>
+            <div class="profile-stack">
+              <div class="profile-item">
+                <span data-i18n="profRoleK">美妝行銷實戰</span>
+                <span data-i18n="profRoleV">5 年經驗</span>
+              </div>
+              <div class="profile-item">
+                <span data-i18n="profPrevK">先前歷練</span>
+                <span data-i18n="profPrevV">軟體產品經理 (PM)</span>
+              </div>
+              <div class="profile-item">
+                <span data-i18n="profTargetK">目標定位</span>
+                <span data-i18n="profTargetV">L'Oréal Taiwan 行銷 / EC / CMI</span>
+              </div>
+              <div class="profile-item">
+                <span data-i18n="profMethodK">工作流</span>
+                <span data-i18n="profMethodV">PM 規格編排 × AI 協作 × 252 項檢核</span>
+              </div>
+            </div>
+            <div class="profile-foot" data-i18n="profileFoot">
+              核心主張：不迷信虛榮營收與單一工具結論，用可重現的口徑守護品牌價格力、毛利貢獻與消費者信任。
+            </div>
+          </aside>
+        </div>
+
+        <!-- Executive KPI Strip -->
+        <div class="kpi-strip">
+          <a href="#market" class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-tag" data-i18n="kpi1Tag">藥妝零售業 2025</span>
+              <span class="badge badge-neutral">L1 · A</span>
+            </div>
+            <div class="kpi-value">2,160<span style="font-size:1.1rem;font-weight:500;"> 億</span></div>
+            <div class="kpi-caption" data-i18n="kpi1Cap">2021–25 CAGR 3.2%（慢於整體零售 4.2%）；純電商美粧另計約 478 億</div>
+          </a>
+
+          <a href="#promo" class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-tag" data-i18n="kpi2Tag">9 折檔期打平門檻</span>
+              <span class="badge badge-amber" data-i18n="tagEst">試算</span>
+            </div>
+            <div class="kpi-value risk">+31%<span style="font-size:1.1rem;font-weight:500;"> / +77%</span></div>
+            <div class="kpi-caption" data-i18n="kpi2Cap">無提前購買需多賣 31%；若 20% 為提前購買則須多賣 77% 才不虧</div>
+          </a>
+
+          <a href="#channel" class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-tag" data-i18n="kpi3Tag">通路每件貢獻極差</span>
+              <span class="badge badge-amber" data-i18n="tagEst">試算</span>
+            </div>
+            <div class="kpi-value teal">72<span style="font-size:1.1rem;font-weight:500;"> 元</span></div>
+            <div class="kpi-caption" data-i18n="kpi3Cap">580 元單品 L3 介於 201.6–273.8 元；CAC 300 時 10 情境中 4 個虧損</div>
+          </a>
+
+          <a href="#geo" class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-tag" data-i18n="kpi4Tag">AI 來源池 Top 12</span>
+              <span class="badge badge-gold">L'Oréal</span>
+            </div>
+            <div class="kpi-value gold">5 / 12</div>
+            <div class="kpi-caption" data-i18n="kpi4Cap">理膚寶水（#1）、巴黎萊雅、契爾氏、適樂膚、亞曼尼入列（依公開資訊歸屬）</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 00: L'Oréal Strategic Lens -->
+    <section id="loreal" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-i18n="eyebrowLoreal">00 · L'Oréal STRATEGIC LENS</div>
+            <h2 data-i18n="hLoreal">對萊雅行銷團隊，這份研究解決哪 3 個真問題？</h2>
+            <p class="section-desc" data-i18n="descLoreal">
+              超越一般「產業現況摘要」，直接對齊國際美妝集團在台灣面臨的三個資源配置張力：價格形象 vs 平台檔期、專櫃體驗 vs 線上成交、傳統 SEO vs AI 搜尋可見度。
+            </p>
+          </div>
+          <span class="badge badge-gold">Beauty Tech × Growth</span>
+        </div>
+
+        <div class="grid-3">
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3 data-i18n="p1Title">守護品牌價值，用增量門檻取代盲目折扣</h3>
+            <p data-i18n="p1Desc">
+              雙 12 觀察顯示高價專櫃品牌（蘭蔻、契爾氏、YSL、Armani 等）較少直接降價，多以買大送小、滿額贈與點數回饋守價。搭配互動門檻計算器，與電商平台談版位時能精準拒絕「賠毛利也換不到增量」的折扣要求。
+            </p>
+          </div>
+          <div class="pillar-card teal">
+            <div class="pillar-num">02</div>
+            <h3 data-i18n="p2Title">搶佔 AI 搜尋來源池（Beauty Tech × GEO）</h3>
+            <p data-i18n="p2Desc">
+              在 30 題購物問題代理量測中，美妝媒體佔約 52%；理膚寶水觸及 15/29 題並名列 Google AI 摘要首推。但 93 個有日期網頁中有 58 頁早於 2024 年——持續更新權威評測與強化官網結構化資訊，是 2027 低成本高槓桿佈局。
+            </p>
+          </div>
+          <div class="pillar-card risk">
+            <div class="pillar-num">03</div>
+            <h3 data-i18n="p3Title">改寫 OMO KPI，迎戰 2027 費率與法規拐點</h3>
+            <p data-i18n="p3Desc">
+              僅 14.9% 受訪者（專櫃客 16.9%）把專櫃當購買終點，81.1% 重視現場試質地／色號。將專櫃績效延伸到試用後 30 天跨通路轉換，並提前因應 2027-01 momo 金流調升、蝦皮小舖與 GMP/PIF 全面適用。
+            </p>
+          </div>
+        </div>
+
+        <div class="regional-note">
+          <div data-i18n="regionalText">
+            <strong>萊雅集團區域揭露脈絡（L1 · B）：</strong>北亞區 2025 年營收 <strong>100.75 億歐元</strong>（可比 +0.5%，報告 -2.2%），2026 前九個月 77.4 億歐元（可比 +5.5%）。集團未單獨揭露台灣數字——因此在地競爭必須靠「通路覆蓋 × 單位價格帶 × AI 搜尋聲量」等代理指標持續追蹤。
+          </div>
+          <span class="badge badge-neutral">L'Oréal 2025 Annual Results</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: Market Reality -->
+    <section id="market" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-i18n="eyebrowMarket">01 · MARKET REALITY & DEFINITIONS</div>
+            <h2 data-i18n="hMarket">市場成長放緩且高度分化，先釐清口徑再談目標</h2>
+            <p class="section-desc" data-i18n="descMarket">
+              台灣沒有官方單一「美妝電商總額」。看清每個官方數字的邊界，才能避免把「藥妝通路」或「綜合電商」的數據直接拿來訂品牌年度 KPI。
+            </p>
+          </div>
+          <div class="seg-tabs" id="market-tabs" role="tablist">
+            <button type="button" class="active" data-tab="turnover" data-i18n="tabTurnover">藥妝營業額 (2021–26)</button>
+            <button type="button" data-tab="online" data-i18n="tabOnline">網路銷售占比 (季)</button>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 id="market-left-title">藥品、醫療用品及化粧品零售業營業額</h3>
+                <p class="card-sub" id="market-left-sub">經濟部統計處（L1 · A）；2026 為 1–10 月初步值，不與全年直接比較</p>
+              </div>
+              <span class="badge badge-teal">T1 / T2</span>
+            </div>
+            <div class="chart-wrap" id="chart-market-left"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 data-i18n="hRetailYoy">2026 年 1–10 月營收年增率：零售商 vs 產業</h3>
+                <p class="card-sub" data-i18n="subRetailYoy">實心＝累計核對一致或官方 A 級；斜紋＝第三方整理未核對（虛線為藥妝產業 +4.9%）</p>
+              </div>
+              <span class="badge badge-neutral">T4</span>
+            </div>
+            <div class="chart-wrap" id="chart-retail-yoy"></div>
+          </div>
+        </div>
+
+        <div class="grid-2 mt-20">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 data-i18n="hMargins">通路經營模式：毛利率 vs 營業利益率（2026 Q1–Q3）</h3>
+                <p class="card-sub" data-i18n="subMargins">已統一四捨五入至小數 1 位（滑過顯示原始 2 位）；寶雅為 C 級三家媒體轉述一致</p>
+              </div>
+              <span class="badge badge-neutral">T5</span>
+            </div>
+            <div class="chart-wrap" id="chart-margins"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 data-i18n="hImports">供給結構：2026 上半年彩妝保養品進口前三大</h3>
+                <p class="card-sub" data-i18n="subImports">未來流通研究所整理（L1 · C），韓國年增 +33.7% 首度超越法、日</p>
+              </div>
+              <span class="badge badge-amber">T10 · L1 C</span>
+            </div>
+            <div class="chart-wrap" id="chart-imports"></div>
+            <p class="chart-caption" data-i18n="capImports">
+              註：前三大合計 106.8 億（回推進口總額約 158.7 億）。C 級原文未註明 HS 範圍與商品定義，不可與經濟部美元 CIF 口徑相加；方向與 CMRI 跨境調查「29.2% 購自韓國」一致。
+            </p>
+          </div>
+        </div>
+
+        <div class="scope-grid">
+          <div class="scope-card">
+            <div class="scope-num">478 億</div>
+            <div class="scope-title" data-i18n="sc1Title">≠ 台灣美妝電商總額</div>
+            <p class="scope-text" data-i18n="sc1Text">經濟部經營實況調查 2025 年電子購物業「個人清潔及美粧保養」占比 9.9% × 4,827 億（試算）。含沐浴乳，且不含藥妝、百貨與品牌官網的線上業績。</p>
+          </div>
+          <div class="scope-card">
+            <div class="scope-num">7.2%</div>
+            <div class="scope-title" data-i18n="sc2Title">≠ 台灣美妝網購滲透率</div>
+            <p class="scope-text" data-i18n="sc2Text">2026 前三季「藥妝零售業」網路銷售 119 億（+3.0%，慢於整體零售 +10.1%）。此數字已合併該業在第三方平台與自建站的銷售，無法拆平台 vs 官網。</p>
+          </div>
+          <div class="scope-card">
+            <div class="scope-num">24.7%</div>
+            <div class="scope-title" data-i18n="sc3Title">韓國進口比重 ≠ 聲量比重</div>
+            <p class="scope-text" data-i18n="sc3Text">2026 H1 韓國進口 39.2 億（+33.7%），但在 AI 搜尋來源池的已編碼品牌出現中僅占 12.5%——兩個口徑不同，列為值得追蹤的「供給 vs 聲量落差假說」。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Interactive Promo Break-Even Simulator (FLAGSHIP) -->
+    <section id="promo" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-i18n="eyebrowPromo">02 · FLAGSHIP SIMULATOR · PROMO INCREMENTALITY</div>
+            <h2 data-i18n="hPromo">檔期到底有沒有賺？報名前 30 秒算出增量門檻</h2>
+            <p class="section-desc" data-i18n="descPromo">
+              把蝦皮檔期加收 4% 手續費、折扣、額外贈品廣告費，以及「提前購買（Pull-forward）」全部放進同一個方程式。預設情境精準重現報告附件表 T14b，任意拖拉滑桿即可即時試算。
+            </p>
+          </div>
+          <span class="badge badge-gold">Case 1 · T12 / T14b</span>
+        </div>
+
+        <div class="preset-row" id="promo-presets">
+          <button type="button" class="preset-btn" data-disc="1.0" data-extra="0" data-shift="0">不打折 (無移轉)</button>
+          <button type="button" class="preset-btn active" data-disc="0.9" data-extra="0" data-shift="0">9 折 · 基準 (T14b)</button>
+          <button type="button" class="preset-btn" data-disc="0.9" data-extra="0" data-shift="20">9 折 · 提前購買 20%</button>
+          <button type="button" class="preset-btn" data-disc="0.9" data-extra="3000" data-shift="20">9 折 · 雙重壓力</button>
+          <button type="button" class="preset-btn" data-disc="0.85" data-extra="0" data-shift="20">85 折 · 提前購買 20%</button>
+          <button type="button" class="preset-btn" data-disc="0.8" data-extra="3000" data-shift="20">8 折 · 雙重壓力</button>
+        </div>
+
+        <div class="grid-sim">
+          <div class="sim-panel">
+            <h3 style="margin-bottom:16px;" data-i18n="simParams">情境參數設定（蝦皮一般賣家）</h3>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span data-i18n="lblDisc">檔期折扣</span>
+                <span class="slider-val" id="val-disc">9.0 折（NT$ 522）</span>
+              </div>
+              <input type="range" id="in-disc" min="65" max="100" step="1" value="90" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span data-i18n="lblBase">平日基準銷量（件）</span>
+                <span class="slider-val" id="val-base">100 件</span>
+              </div>
+              <input type="range" id="in-base" min="50" max="500" step="10" value="100" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span data-i18n="lblPromoUnits">預估檔期當天銷量（件）</span>
+                <span class="slider-val" id="val-units">150 件</span>
+              </div>
+              <input type="range" id="in-units" min="80" max="1200" step="1" value="150" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span data-i18n="lblExtra">額外活動成本（贈品／素材／廣告）</span>
+                <span class="slider-val" id="val-extra">NT$ 0</span>
+              </div>
+              <input type="range" id="in-extra" min="0" max="15000" step="500" value="0" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-label">
+                <span data-i18n="lblShift">提前購買移轉比例（Pull-forward）</span>
+                <span class="slider-val" id="val-shift">0%</span>
+              </div>
+              <input type="range" id="in-shift" min="0" max="40" step="5" value="0" />
+            </div>
+
+            <p class="chart-caption" style="margin-top:8px;" data-i18n="promoAssump">
+              基準假設：原價 580 元（未稅 552.38）、商品成本 110、耗材 10、退貨 3%、混合廣告 12%。平日每件 L3 貢獻 = 250.2 元；預設 4 個折扣檔次直取附件表 T14b，其餘折扣採連續線性近似計算。
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="verdict-box">
+              <div class="verdict-stat" id="v-be-box">
+                <div class="verdict-label" data-i18n="vBeLabel">最少打平件數（進位）</div>
+                <div class="verdict-num" id="v-be">131 件</div>
+                <div class="verdict-note" id="v-be-pct">需比平日多 +31.0%</div>
+              </div>
+              <div class="verdict-stat" id="v-inc-box">
+                <div class="verdict-label" data-i18n="vIncLabel">預估增量貢獻</div>
+                <div class="verdict-num" id="v-inc">+3,645 元</div>
+                <div class="verdict-note" id="v-inc-note">已扣基準貢獻與移轉損失</div>
+              </div>
+              <div class="verdict-stat gold">
+                <div class="verdict-label" data-i18n="vEdgeLabel">少賣 1 件檢核（Edge Case）</div>
+                <div class="verdict-num" id="v-edge">-83.8 元</div>
+                <div class="verdict-note" id="v-edge-note">賣 130 件仍為負，禁止四捨五入</div>
+              </div>
+            </div>
+
+            <div class="legend-row">
+              <span class="legend-item"><span class="legend-dot" style="background:#1A535C"></span>無額外成本／移轉</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#C47F2A"></span>僅額外成本 3,000</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#9E7838"></span>僅提前購買 20%</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#B44B3A"></span>兩者都有</span>
+            </div>
+            <div class="chart-wrap" id="chart-promo"></div>
+
+            <div class="strategy-callout" id="promo-advice"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Channel Unit Economics & 2027 momo Toggle -->
+    <section id="channel" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-i18n="eyebrowChannel">03 · CHANNEL UNIT ECONOMICS · 2026 VS 2027</div>
+            <h2 data-i18n="hChannel">同一件 580 元商品，在各通路真正留下多少？</h2>
+            <p class="section-desc" data-i18n="descChannel">
+              破除「只比抽成 %」的盲點：清楚拆分<strong>平台費、賣家自付物流（60 元）與混合廣告</strong>，並內建 <strong>2027-01-04 momo 金流費 2% → 2.5%</strong> 一鍵切換與 CAC 壓力測試。
+            </p>
+          </div>
+          <span class="badge badge-teal">Case 2 · T13 / T13e / T16</span>
+        </div>
+
+        <div class="card" style="margin-bottom:20px;">
+          <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;">
+            <div style="min-width:260px;flex:1;">
+              <div class="control-label">
+                <span data-i18n="lblCac">新客取得成本 CAC（首單＝L2b − CAC，不重複扣廣告）</span>
+                <span class="slider-val" id="val-cac">NT$ 300</span>
+              </div>
+              <input type="range" id="in-cac" min="0" max="550" step="10" value="300" />
+              <div class="preset-row" style="margin:8px 0 0;">
+                <button type="button" class="preset-btn cac-btn" data-cac="150">CAC 150</button>
+                <button type="button" class="preset-btn cac-btn active" data-cac="300">CAC 300</button>
+                <button type="button" class="preset-btn cac-btn" data-cac="450">CAC 450</button>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <div class="seg-tabs" id="momo-year-tabs">
+                <button type="button" class="active" data-year="2026">momo 2026（2.0%）</button>
+                <button type="button" data-year="2027">momo 2027-01-04（2.5%）</button>
+              </div>
+              <label class="switch-row">
+                <input type="checkbox" id="toggle-yahoo-buyer" />
+                <span data-i18n="lblYahoo">顯示 Yahoo 買家付運費（非同口徑）</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-asymmetric">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 data-i18n="hUeSummary">CAC 壓力測試摘要</h3>
+                <p class="card-sub" data-i18n="subUeSummary">排除 SHOPLINE 新站第一年（固定成本另計）與 Yahoo 買家付運費，共 10 個常態情境</p>
+              </div>
+            </div>
+            <div id="ue-kpi-summary"></div>
+            <div class="strategy-callout" id="momo-callout" style="margin-top:16px;"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 data-i18n="hUeChart">各通路每件行銷前貢獻（L2b）與廣告後貢獻（L3）</h3>
+                <p class="card-sub" data-i18n="subUeChart">虛線為目前設定的 CAC；momo 右側直接標示「平台費 + 賣家物流 = 含物流成本率」</p>
+              </div>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="legend-swatch" style="background:#1A535C"></span>L3（扣 12% 混合廣告後）</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#8AB3B8"></span>混合廣告空間（L2b − L3）</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#B44B3A"></span>當前 CAC 門檻線</span>
+            </div>
+            <div class="chart-wrap" id="chart-ue"></div>
+          </div>
+        </div>
+
+        <div class="card mt-20">
+          <div class="card-header">
+            <h3>通路損益兩平與新客首單明細表（未稅，NT$）</h3>
+            <span class="badge badge-neutral">L1–L3 Profit Layers</span>
+          </div>
+          <div class="table-wrap">
+            <table id="table-ue">
+              <thead>
+                <tr>
+                  <th>通路情境</th>
+                  <th class="r">平台費率</th>
+                  <th class="r">含賣家物流</th>
+                  <th class="r">L2b 行銷前</th>
+                  <th class="r">L3 扣廣告</th>
+                  <th class="r">損益兩平件數</th>
+                  <th class="r" id="th-first-order">CAC 300 首單</th>
+                  <th class="r">需回購補回</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p class="chart-caption">
+            註：回購每單扣再行銷成本 20 元、回收次數無條件進位。SHOPLINE 新站第一年另加年費 55,000＋設定費 5,000 元，故損益兩平件數升至 637 件。自建官網未計建置與維運成本（無公開基準）。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Competitive Pricing & Channel Matrix -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-i18n="eyebrowPricing">04 · COMPETITIVE PRICING & CHANNEL COVERAGE</div>
+            <h2 data-i18n="hPricing">別把「樣本組成差異」誤讀為「通路比較便宜」</h2>
+            <p class="section-desc" data-i18n="descPricing">
+              同品類、同計量單位標價抽樣 108 筆（2026-12-14 雙 12 單日，L2）。已修復原 PDF 品牌標籤截斷問題，並將屈臣氏來源（COSRX）與萊雅集團品牌以顏色清楚區分。
+            </p>
+          </div>
+          <span class="badge badge-gold">T9e / T9f / T6b</span>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="seg-tabs" id="price-cat-tabs">
+              <button type="button" class="active" data-cat="serum">臉部精華 (NT$/ml)</button>
+              <button type="button" data-cat="cream">臉部乳霜 (NT$/ml)</button>
+              <button type="button" data-cat="foundation">粉底 (NT$/ml)</button>
+              <button type="button" data-cat="cushion">氣墊粉底 (NT$/g)</button>
+            </div>
+            <label class="switch-row" id="wrap-official-only">
+              <input type="checkbox" id="toggle-official-only" />
+              <span>僅看品牌官網／集團網站（排除屈臣氏）</span>
+            </label>
+          </div>
+
+          <div class="legend-row">
+            <span class="legend-item"><span class="legend-swatch" style="background:#9E7838"></span>萊雅集團品牌（Lancôme / YSL / Armani / Kiehl's / La Roche-Posay）</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#1A535C"></span>其他官網／集團網站價</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#C47F2A"></span>通路價（COSRX 屈臣氏，非官網）</span>
+          </div>
+
+          <div id="price-ratio-banner" class="regional-note" style="margin:8px 0 18px;"></div>
+          <div class="chart-wrap" id="chart-pricing"></div>
+        </div>
+
+        <div class="card mt-20">
+          <div class="card-header">
+            <div>
+              <h3>17 個重點品牌通路覆蓋狀態（646 格矩陣彙總）</h3>
+              <p class="card-sub">「未確認」代表公開頁面找不到證據，不等於品牌沒有；2026-12-15 重查保留前後紀錄</p>
+            </div>
+            <span class="badge badge-neutral">L2 · B</span>
+          </div>
+          <div class="legend-row">
+            <span class="legend-item"><span class="legend-swatch" style="background:#1A535C"></span>確認</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#5E969E"></span>部分</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#C47F2A"></span>推定</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#B44B3A"></span>否（官方頁明示無）</span>
+            <span class="legend-item"><span class="legend-swatch" style="background:#D8D2C8"></span>未確認</span>
+          </div>
+          <div class="chart-wrap" id="chart-matrix-summary"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: OMO Consumer Journey & AI Search / GEO Lab -->
+    <section id="geo" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-i18n="eyebrowGeo">05 · OMO JOURNEY & AI SEARCH VISIBILITY (GEO)</div>
+            <h2 data-i18n="hGeo">專櫃負責試用、線上負責成交，AI 搜尋重寫流量入口</h2>
+            <p class="section-desc" data-i18n="descGeo">
+              代理量測的是「AI 回答可能取材的搜尋來源池」，不是 AI 回答本身。自我驗收時以台灣地區 Bing 重搜同 30 題，主動修正了原本「沒有品牌官網」的過度推論。
+            </p>
+          </div>
+          <span class="badge badge-gold">Case 3 & 6 · T17–T23</span>
+        </div>
+
+        <!-- OMO Journey Flow -->
+        <div class="journey-grid">
+          <div class="journey-step">
+            <div class="journey-stage">01 · 發現</div>
+            <div class="journey-metric">50.9%</div>
+            <div class="journey-label">@cosme 等評價網站</div>
+            <p class="journey-note">社群 50.6%、藥妝 40.5%、專櫃 23.0%（全體；專櫃客 51.5 / 51.9 / 39.6 / 29.9%）。CMRI 會員調查 C。</p>
+          </div>
+          <div class="journey-step">
+            <div class="journey-stage">02 · 評估</div>
+            <div class="journey-metric">4.6<span style="font-size:1rem;"> / 5</span></div>
+            <div class="journey-label">品質與成分安全 4.4</div>
+            <p class="journey-note">促銷 4.3、KOL 代言人 2.8 最低（自述態度，不代表實際轉換）。CMRI 2025 C。</p>
+          </div>
+          <div class="journey-step highlight">
+            <div class="journey-stage">03 · 體驗（專櫃角色）</div>
+            <div class="journey-metric">81.1%</div>
+            <div class="journey-label">試質地、色號、香味</div>
+            <p class="journey-note">粉底 66.8%（專櫃客 71.9%）、高價保養 54.4% 需現場確認；81.1% 原文未註明分母。</p>
+          </div>
+          <div class="journey-step highlight">
+            <div class="journey-stage">04 · 購買（線上成交）</div>
+            <div class="journey-metric">14.9%</div>
+            <div class="journey-label">把專櫃當購買地點</div>
+            <p class="journey-note">專櫃客亦僅 16.9%。線上隨時下單優勢 70.3%（與專櫃角色 70.3% 為不同題目）。</p>
+          </div>
+          <div class="journey-step">
+            <div class="journey-stage">05 · 回購與跨境</div>
+            <div class="journey-metric">67.6%</div>
+            <div class="journey-label">效果穩定勝過櫃姐熟悉</div>
+            <p class="journey-note">「櫃姐熟悉需求」僅 14.6%（專櫃客 15.1%）；跨境買家最在意正品驗證 67.3%。</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>雙搜尋引擎交叉驗證：哪些結論站得住腳？</h3>
+                <p class="card-sub">30 個購物問題，原工具（美國位置，272 結果） vs Bing（台灣地區，258 結果）</p>
+              </div>
+              <span class="badge badge-teal">T22 · 修正結論</span>
+            </div>
+            <div class="legend-row">
+              <span class="legend-item"><span class="legend-swatch" style="background:#9A9388"></span>原工具（美國位置）</span>
+              <span class="legend-item"><span class="legend-swatch" style="background:#1A535C"></span>Bing（台灣地區）</span>
+            </div>
+            <div class="chart-wrap" id="chart-ai-compare"></div>
+            <p class="chart-caption">
+              穩健結論：美妝媒體皆占約 52%。工具相依：前 4 大集中度（66.4% → 34.9%）與品牌/零售商自有網站出現題數（0 → 13 題，嚴格口徑 7 題）。兩工具網域 Jaccard 僅 0.085。
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>來源池品牌觸及 Top 12（29 題未點名品牌）</h3>
+                <p class="card-sub">點數＝出現在幾題的前 5 個台灣網頁；金色＝萊雅集團品牌（依公開資訊判斷）</p>
+              </div>
+              <label class="switch-row" style="padding:6px 10px;">
+                <input type="checkbox" id="toggle-loreal-highlight" checked />
+                <span>醒目標示萊雅 5 品牌</span>
+              </label>
+            </div>
+            <div class="chart-wrap" id="chart-ai-brands"></div>
+            <p class="chart-caption">
+              29 題的首位推薦品牌分散在 24 個品牌，無單一絕對霸主（理膚寶水最多 3 題）。註：T17b 網頁稱美麗321（beauty321.com），T23 另見 beauty321.org，網域差異列於說明。
+            </p>
+          </div>
+        </div>
+
+        <div class="card mt-20">
+          <div class="card-header">
+            <div>
+              <h3>Google AI 摘要實際回答小樣本（未登入、地區台灣，2026-12-17）</h3>
+              <p class="card-sub">題數太少不算比例，僅展示實際結構與品牌官網引用現象；第 4 次遇人機驗證立即停止、未繞道</p>
+            </div>
+            <span class="badge badge-risk">T23 · n=3 實際樣本</span>
+          </div>
+          <div class="grid-2" id="ao-samples-grid"></div>
+          <div class="regional-note" style="border-left-color:var(--risk);margin-top:16px;">
+            <div>
+              <strong>化粧品廣告合規警報（第 12 章／T20）：</strong>在代理量測的台灣網頁中，有 <strong>8 頁</strong>使用「生髮」「改善掉髮」「根治」「消炎」等產品功效用語（4 頁集中在頭皮精華題）。台灣化粧品宣稱醫療效能可罰 <strong>60–500 萬元</strong>（虛偽誇大 4–20 萬元），品牌與媒體合作必須前置審核，避免 AI 摘要放大違規說法。
+            </div>
+            <span class="badge badge-risk">Law Compliance</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06: CRM Methodology & Data Rigor Lab -->
+    <section id="crm" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-i18n="eyebrowCrm">06 · CRM METHODOLOGY & DATA RIGOR (L4 DEMO)</div>
+            <h2 data-i18n="hCrm">定義錯一步，LTV 與回購率就失真：可遷移的 CRM 管線</h2>
+            <p class="section-desc" data-i18n="descCrm">
+              重點不在模擬數字本身，而在展示<strong>能直接改讀品牌真實訂單的嚴謹規則</strong>：退款歸屬缺欄不歸零、嚴格時間序漏斗、左右截尾處理，以及將 RF 分群與新客實驗母體分開。
+            </p>
+          </div>
+          <span class="badge badge-amber">Case 4 & 5 · L4 模擬</span>
+        </div>
+
+        <div class="l4-banner">
+          <div><strong>資料誠實聲明：</strong>本區全部數字來自固定亂數種子產生的 <strong>L4 模擬資料</strong>（29,789 列、16,609 張發票、6,000 位顧客），僅示範定義與程式驗收方法，<strong>不代表台灣美妝市場或任何真實品牌表現</strong>。</div>
+          <span class="badge badge-amber">Method Demo Only</span>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>LTV 修正拆解瀑布圖（CAC 前，NT$）</h3>
+                <p class="card-sub">每改一條口徑與欄位都留紀錄，總計修正 +226.2 元（2,040.3 → 2,266.5）</p>
+              </div>
+              <span class="badge badge-teal">S3_ltv_bridge</span>
+            </div>
+            <div class="chart-wrap" id="chart-ltv-bridge"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>右截尾影響：正確分母 vs 天真全體分母</h3>
+                <p class="card-sub">365 天回購率若未排除觀察期不足的新客，會憑空低估約 10 個百分點</p>
+              </div>
+              <span class="badge badge-risk">S3_repurchase_windows</span>
+            </div>
+            <div class="chart-wrap" id="chart-repurchase"></div>
+          </div>
+        </div>
+
+        <div class="card mt-20">
+          <div class="card-header">
+            <div>
+              <h3>截尾 Cohort 留存率熱力圖（%，L4 模擬）</h3>
+              <p class="card-sub">灰色格子代表資料截止日尚未觀察到的月份——嚴禁補 0，避免誤判成顧客流失。滑鼠移到任一格看明細。</p>
+            </div>
+            <span class="badge badge-neutral">S3_cohort_retention_censored</span>
+          </div>
+          <div class="cohort-scroll" id="chart-cohort"></div>
+        </div>
+
+        <div class="grid-2 mt-20">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>RF 分群：顧客數占比 vs 營收占比（排除批發）</h3>
+                <p class="card-sub">只用 R/F 分群，M 僅用於描述營收；首購後 90 天實驗母體另建，不從 RF 挑人</p>
+              </div>
+              <span class="badge badge-neutral">S2_rfm_segments</span>
+            </div>
+            <div class="chart-wrap" id="chart-rfm"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>退款歸屬 6 種缺欄壓力測試（3.1 舊版 vs 3.2 新版）</h3>
+                <p class="card-sub">切換情境看「只靠連結欄位」為何會讓退款整批歸零</p>
+              </div>
+              <span class="badge badge-teal">S3_refund_robustness</span>
+            </div>
+            <div class="table-wrap">
+              <table id="table-refund">
+                <thead>
+                  <tr>
+                    <th>缺欄情境</th>
+                    <th class="r">3.1 扣退款</th>
+                    <th class="r">3.2 扣退款</th>
+                    <th class="r">3.2 LTV(CAC前)</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p class="chart-caption">
+              舊版程式在任何連結欄位缺漏時退款扣除皆為 0 元（LTV 虛高至 2,309.3）；3.2 新版依「明細 → 發票 → 同客同品 → 總營收另列」四層兜底，6 種情況皆扣足 549,603 元。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07: 2027 Roadmap & PM x AI Orchestration -->
+    <section id="roadmap" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-i18n="eyebrowRoadmap">07 · 2027 TIMELINE & PM × AI WORKFLOW</div>
+            <h2 data-i18n="hRoadmap">2027 已確定的變化，與前軟體 PM 的 AI 協作治理</h2>
+            <p class="section-desc" data-i18n="descRoadmap">
+              不隱瞞使用 AI 協作：身為前軟體 PM，我把 AI 當作研究與工程團隊來管理——由我負責定義問題、規格與驗收邊界，用自動化檢核與跨工具重測確保每個數字經得起主管挑戰。
+            </p>
+          </div>
+          <span class="badge badge-gold">Ch. 12 & 14 · Governance</span>
+        </div>
+
+        <h3 style="margin-bottom:14px;">2027 年已確定的關鍵時點</h3>
+        <div class="timeline-grid">
+          <div class="tl-item">
+            <div class="tl-date">2027-01-04</div>
+            <div class="tl-title">momo 金流費 2% → 2.5%</div>
+            <p class="tl-desc">全額 mo 點/幣維持 2%。580 元單品 L3 降至 210.6 元、物流打平門檻由 38.6 收緊至 35.7 元。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-date">2027-01-07</div>
+            <div class="tl-title">蝦皮小舖開放</div>
+            <p class="tl-desc">只收 2.5% 金流費、每月前 5 筆免成交手續費，但不可參加免運專案；適合觀察微型競爭者動向。</p>
+          </div>
+          <div class="tl-item reg">
+            <div class="tl-date">2027 全年</div>
+            <div class="tl-title">GMP / PIF 全面適用首年</div>
+            <p class="tl-desc">2026-07-01 起全面上路；委託代工不免除標示業者的 PIF 義務，新品上市法規成本墊高。</p>
+          </div>
+          <div class="tl-item reg">
+            <div class="tl-date">2027-10-01</div>
+            <div class="tl-title">成分使用限制表生效</div>
+            <p class="tl-desc">2027-09-30 前製造／輸入者可售至效期；品牌須於上半年完成既有配方與文案合規盤點。</p>
+          </div>
+          <div class="tl-item data">
+            <div class="tl-date">2027 秋季</div>
+            <div class="tl-title">經營實況調查更新</div>
+            <p class="tl-desc">經濟部下一版調查預計發布，可驗證電子購物業者美粧占比（9.9%）是否止跌回升。</p>
+          </div>
+        </div>
+
+        <h3 style="margin:36px 0 14px;">PM × AI 協作與品管方法論（透明揭露）</h3>
+        <div class="pm-flow">
+          <div class="pm-step">
+            <div class="pm-step-num">STEP 01 · HUMAN</div>
+            <h3>商業命題與規格定義</h3>
+            <p>由我決定題目、研究邊界、L1–L4 資料分級、A–D 證據等級與 6 個對齊美妝行銷／EC／CMI／CRM 的案例架構。</p>
+          </div>
+          <div class="pm-step">
+            <div class="pm-step-num">STEP 02 · ORCHESTRATION</div>
+            <h3>多 AI 協作與獨立審閱</h3>
+            <p>委派 Claude 進行公開資料整理、Python 計算管線與初稿產製；階段 0–3.2 另由 ChatGPT 獨立審閱提出 56 項修正意見。</p>
+          </div>
+          <div class="pm-step">
+            <div class="pm-step-num">STEP 03 · QA & AUDIT</div>
+            <h3>對抗測試與 252 項自動檢核</h3>
+            <p>針對缺欄退款做 6 種壓力測試、跨工具以 Bing TW 重搜推翻過度結論、全新環境重跑兩次儲存格零差異。</p>
+          </div>
+          <div class="pm-step">
+            <div class="pm-step-num">STEP 04 · GOVERNANCE</div>
+            <h3>版本不覆蓋與合規邊界</h3>
+            <p>4.1→4.3 保留變動清單與 SHA-256 雜湊驗證（13/13 吻合）；遇人機驗證與網路封鎖立即停止，絕不繞道。</p>
+          </div>
+        </div>
+
+        <div class="errata-box">
+          <strong>本互動版已主動修正／統一的 4.3 報告細節（展現文件 QA 紀律）：</strong>
+          <ul>
+            <li><strong>統一分類名詞：</strong>原報告 <code>表 0-2</code> 將 <code>L3</code> 定義為「公開資料集（未使用）」，但作品集與 README 寫為「依公開規則計算」。本互動版清楚拆分為<strong>資料來源層級（L1–L4 依原報告／試算另標）</strong>與<strong>損益計算層級（L1/L2/L2b/L3）</strong>，消除歧義。</li>
+            <li><strong>統一捨入規則：</strong>修正原報告 <code>圖 5-3</code>（銀行家捨入 14.8 / 2.6）與正文（14.9% / 2.7%）的尾差，圖面顯示 1 位並於滑過時揭露原始 2 位（14.85% / 2.65%）。</li>
+            <li><strong>改善圖表誤讀風險：</strong>補齊 <code>La Roche-Posay</code> 與 <code>Clé de Peau Beauté</code> 完整名稱；COSRX 改用琥珀色標示屈臣氏來源；<code>Yahoo 買家付運費</code> 改為預設折疊且非同口徑提示；<code>momo</code> 並列平台費與含物流成本率。</li>
+            <li><strong>網域核對註記：</strong>標註 <code>T17b</code> 使用「美麗321（beauty321.com）」而 <code>T23</code> Google AI 摘要回傳 <code>beauty321.org</code>，並提示「美人圈」同集團網域差異。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">Anii · Taiwan Beauty E-Commerce Showcase</div>
+          <div class="footer-meta">
+            基於《2026 台灣美妝電商產業研究報告》正式版 4.3（資料截止 2026-12-17）與數據附件 51 張表建置。<br />
+            建議發布前於 <code>index.html</code> 頁尾填入你的 Email、LinkedIn 或完整 PDF 雲端下載連結。
+          </div>
+        </div>
+        <div class="footer-meta" style="text-align:right;">
+          97 筆來源 · 252 項自動檢核 · SHA-256 13/13 Verified<br />
+          Zero external runtime dependency · Static deploy ready
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
