@@ -60,7 +60,8 @@ body {
   background: var(--bg);
   color: var(--ink);
   line-height: 1.65;
-  overflow-x: hidden;
+  /* Clip wide content without making the body a scroll container for the sticky header. */
+  overflow-x: clip;
 }
 
 .num, .kpi-value, td, .slider-val, .verdict-num {
