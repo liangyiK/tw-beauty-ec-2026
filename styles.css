@@ -199,6 +199,7 @@ body {
 .section {
   padding: 72px 0;
   border-top: 1px solid var(--border);
+  scroll-margin-top: 72px;
 }
 
 .section-header {
@@ -1128,13 +1129,17 @@ footer {
 }
 
 @media (max-width: 720px) {
-  .nav-inner { padding: 0 14px; gap: 8px; }
-  .nav-links, .btn-print { display: none; }
-  .brand-text { font-size: 0.65rem; letter-spacing: 0.1em; }
+  .nav-inner { height: auto; padding: 10px 14px 5px; gap: 6px; flex-wrap: wrap; }
+  .nav-links { order: 3; flex: 1 0 100%; min-width: 0; }
+  .nav-links a { flex: none; }
+  .btn-print { display: none; }
+  .brand-text { font-size: 0.65rem; letter-spacing: 0.1em; white-space: normal; }
+  .nav-brand { flex: 1; min-width: 0; }
+  .brand-mark { flex: none; }
   .container { padding: 0 16px; }
   .hero { padding: 36px 0 36px; }
   .hero h1 { font-size: 1.95rem; }
-  .section { padding: 48px 0; }
+  .section { padding: 48px 0; scroll-margin-top: 106px; }
   .card, .profile-card, .sim-panel { padding: 18px; }
   .profile-item { flex-direction: column; gap: 2px; }
   .profile-item span:last-child { text-align: left; }
