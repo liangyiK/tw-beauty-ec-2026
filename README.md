@@ -1,10 +1,10 @@
 # Taiwan Beauty E-Commerce 2026 — Executive Showcase
 
-**[開啟 2026 台灣美妝電商互動報告](https://tw-beauty-ec-2026.07-rich4-cloudflare.workers.dev/)**
+**[開啟 2026 台灣美妝電商互動報告](https://beauty-research.orbit-shelf.workers.dev/)**
 
-- [檔期模擬器](https://tw-beauty-ec-2026.07-rich4-cloudflare.workers.dev/#promo)　打九折後，需要多賣幾件才能維持原本的貢獻？
-- [通路成本試算](https://tw-beauty-ec-2026.07-rich4-cloudflare.workers.dev/#channel)　調整獲客成本與平台費率，觀察每筆訂單的貢獻。
-- [會員分析](https://tw-beauty-ec-2026.07-rich4-cloudflare.workers.dev/#crm)　比較退款認列方式如何影響回購率與顧客終身價值。
+- [檔期模擬器](https://beauty-research.orbit-shelf.workers.dev/#promo)　打九折後，需要多賣幾件才能維持原本的貢獻？
+- [通路成本試算](https://beauty-research.orbit-shelf.workers.dev/#channel)　調整獲客成本與平台費率，觀察每筆訂單的貢獻。
+- [會員分析](https://beauty-research.orbit-shelf.workers.dev/#crm)　比較退款認列方式如何影響回購率與顧客終身價值。
 
 這是一套專為 **「5 年美妝行銷經驗 × 前軟體 PM」投遞 L’Oréal Taiwan（萊雅）行銷／電商／CMI／CRM 職缺** 打造的互動式作品集網站，資料 100% 取自《2026 台灣美妝電商產業研究報告》數據附件 4.3（截止日 `2026-12-17`）。
 
@@ -20,7 +20,11 @@
 
 直接雙擊 `index.html` 即可用任何瀏覽器開啟（不需要安裝 Node.js、不需要起伺服器）。
 
-## 3 分鐘免費部署（推薦順序）
+## 線上版本
+
+Cloudflare Workers 會在本儲存庫的 `main` 更新時建置並部署至 `beauty-research`。請在 [研究站](https://beauty-research.orbit-shelf.workers.dev/#market) 檢查市場圖表及試算功能。
+
+## 其他部署方式
 
 ### 方案 A：GitHub Pages（最推薦，面試官最信任）
 1. 在 GitHub 建立一個公開（或設為 `public`）repo，例如 `tw-beauty-ec-2026`。
